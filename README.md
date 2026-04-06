@@ -10,23 +10,23 @@ Simple calculator API hosted on APIMATIC
 Run the following command to install the package and automatically add the dependency to your composer.json file:
 
 ```bash
-composer require "cli-v1/cli-sdk:1.0.0"
+composer require "cli-v1/cli-sdk:1.0.12"
 ```
 
 Or add it to the composer.json file manually as given below:
 
 ```json
 "require": {
-    "cli-v1/cli-sdk": "1.0.0"
+    "cli-v1/cli-sdk": "1.0.12"
 }
 ```
 
 You can also view the package at:
-https://packagist.org/packages/cli-v1/cli-sdk#1.0.0
+https://packagist.org/packages/cli-v1/cli-sdk#1.0.12
 
 ## Initialize the API Client
 
-**_Note:_** Documentation for the client can be found [here.](https://www.github.com/WasifMatic/acme-php-sdk/tree/1.0.0/doc/client.md)
+**_Note:_** Documentation for the client can be found [here.](https://www.github.com/WasifMatic/acme-php-sdk/tree/1.0.12/doc/client.md)
 
 The following parameters are configurable for the API Client:
 
@@ -41,7 +41,7 @@ The following parameters are configurable for the API Client:
 | retryOnTimeout | `bool` | Whether to retry on request timeout.<br>*Default*: `true` |
 | httpStatusCodesToRetry | `array` | Http status codes to retry against.<br>*Default*: `408, 413, 429, 500, 502, 503, 504, 521, 522, 524` |
 | httpMethodsToRetry | `array` | Http methods to retry against.<br>*Default*: `'GET', 'PUT'` |
-| proxyConfiguration | [`ProxyConfigurationBuilder`](https://www.github.com/WasifMatic/acme-php-sdk/tree/1.0.0/doc/proxy-configuration-builder.md) | Represents the proxy configurations for API calls |
+| proxyConfiguration | [`ProxyConfigurationBuilder`](https://www.github.com/WasifMatic/acme-php-sdk/tree/1.0.12/doc/proxy-configuration-builder.md) | Represents the proxy configurations for API calls |
 
 The API client can be initialized as follows:
 
@@ -53,20 +53,20 @@ $client = APIMATICCalculatorClientBuilder::init()->build();
 
 ## List of APIs
 
-* [Simple Calculator](https://www.github.com/WasifMatic/acme-php-sdk/tree/1.0.0/doc/controllers/simple-calculator.md)
+* [Simple Calculator](https://www.github.com/WasifMatic/acme-php-sdk/tree/1.0.12/doc/controllers/simple-calculator.md)
 
 ## SDK Infrastructure
 
 ### Configuration
 
-* [ProxyConfigurationBuilder](https://www.github.com/WasifMatic/acme-php-sdk/tree/1.0.0/doc/proxy-configuration-builder.md)
+* [ProxyConfigurationBuilder](https://www.github.com/WasifMatic/acme-php-sdk/tree/1.0.12/doc/proxy-configuration-builder.md)
 
 ### HTTP
 
-* [HttpRequest](https://www.github.com/WasifMatic/acme-php-sdk/tree/1.0.0/doc/http-request.md)
-* [HttpResponse](https://www.github.com/WasifMatic/acme-php-sdk/tree/1.0.0/doc/http-response.md)
+* [HttpRequest](https://www.github.com/WasifMatic/acme-php-sdk/tree/1.0.12/doc/http-request.md)
+* [HttpResponse](https://www.github.com/WasifMatic/acme-php-sdk/tree/1.0.12/doc/http-response.md)
 
 ### Utilities
 
-* [ApiException](https://www.github.com/WasifMatic/acme-php-sdk/tree/1.0.0/doc/api-exception.md)
+* [ApiException](https://www.github.com/WasifMatic/acme-php-sdk/tree/1.0.12/doc/api-exception.md)
 
