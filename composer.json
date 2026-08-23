@@ -26,12 +26,12 @@
     },
     "autoload": {
         "psr-4": {
-            "APIMATICCalculatorLib\\": "src/"
+            "PaypalServerSdkLib\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "APIMATICCalculatorLib\\Tests\\": "tests/"
+            "PaypalServerSdkLib\\Tests\\": "tests/"
         }
     },
     "scripts": {

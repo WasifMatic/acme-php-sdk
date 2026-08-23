@@ -22,10 +22,10 @@ To configure the SDK to use a proxy server, initialize the proxy configuration d
 ```php
 <?php
 
-use APIMATICCalculatorLib\APIMATICCalculatorClientBuilder;
-use APIMATICCalculatorLib\Proxy\ProxyConfigurationBuilder;
+use PaypalServerSdkLib\PaypalServerSdkClientBuilder;
+use PaypalServerSdkLib\Proxy\ProxyConfigurationBuilder;
 // initialize the sdk client using a proxy configuration
-$client = APIMATICCalculatorClientBuilder::init()
+$client = PaypalServerSdkClientBuilder::init()
     ->proxyConfiguration(
         ProxyConfigurationBuilder::init('http://localhost')
             ->port(8080)
