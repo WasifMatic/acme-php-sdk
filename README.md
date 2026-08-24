@@ -22,19 +22,19 @@ The PayPal Server SDK provides integration access to the PayPal REST APIs. The A
 Run the following command to install the package and automatically add the dependency to your composer.json file:
 
 ```bash
-composer require "cli-v1/cli-sdk:10.1.0"
+composer require "cli-v1/cli-sdk:10.1.2"
 ```
 
 Or add it to the composer.json file manually as given below:
 
 ```json
 "require": {
-    "cli-v1/cli-sdk": "10.1.0"
+    "cli-v1/cli-sdk": "10.1.2"
 }
 ```
 
 You can also view the package at:
-https://packagist.org/packages/cli-v1/cli-sdk#10.1.0
+https://packagist.org/packages/cli-v1/cli-sdk#10.1.2
 
 ## Initialize the API Client
 
